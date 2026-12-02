@@ -16,7 +16,7 @@ val keystoreProperties = rootProject.file("keystore.properties").takeIf { it.isF
 
 android {
     namespace = "dev.br1ansouza.motoscope"
-    compileSdk = 37
+    compileSdk { version = release(37) { minorApiLevel = 1 } }
     defaultConfig {
         applicationId = "dev.br1ansouza.motoscope"
         minSdk = 26
