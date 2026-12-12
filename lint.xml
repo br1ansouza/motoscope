@@ -2,7 +2,7 @@
 <lint>
     <!-- A fundação usa um conjunto estável validado, sem perseguir a última versão.
          Estes avisos continuam nos relatórios. Dependabot propõe atualizações para revisão. -->
-    <issue id="GradleDependency,AndroidGradlePluginVersion,OldTargetApi" severity="informational" />
+    <issue id="GradleDependency,NewerVersionAvailable,AndroidGradlePluginVersion,OldTargetApi" severity="informational" />
 
     <!-- O painel é lido em suporte de guidão, com o aparelho deitado e a moto inclinando.
          Deixar a orientação livre faria a tela girar em curva, que é justamente quando ela
